@@ -1,6 +1,6 @@
-#Welcome to Tech Books!
+##Welcome to TechBooks!
 
-This repo was created to help people discover which technical books they should be reading, those they might want to avoid and everything in between.
+This wiki was created to help people discover which technical books they should be reading, those they might want to avoid and everything in between.
 
 What will you read next?
 
