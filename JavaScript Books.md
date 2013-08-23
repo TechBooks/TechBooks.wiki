@@ -1,6 +1,7 @@
 Please remember to add your GitHub username and link to your account here:
 
 * [Tocacar](https://github.com/tocacar)
+* [dcousineau](https://github.com/dcousineau)
 
 -------
 
@@ -27,3 +28,7 @@ Tocacar: A beast of a book with >1,000 pages. Core, client- and server-side Java
 ###[YUI3 Cookbook](http://shop.oreilly.com/product/0636920013303.do)
 
 Tocacar: Excellent, excellent, excellent. Funny, well written and makes it look so easy.
+
+###[High Performance Javascript](http://shop.oreilly.com/product/9780596802806.do)
+
+dcousineau: An extremely well put together resource that's small and concise. Great for reference when doing your first high-demand JavaScript applications and you need a good bead on where to look to gain performance.
