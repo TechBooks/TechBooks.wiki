@@ -1,12 +1,9 @@
-##Contributors
 
 Please remember to add your GitHub username and link to your account here:
 
 [Tocacar](https://github.com/tocacar)
 
 -------
-
-##Books
 
 ###[The Agile Samurai](http://pragprog.com/book/jtrap/the-agile-samurai)
 

@@ -1,12 +1,9 @@
-##Contributors
 
 Please remember to add your GitHub username and link to your account here:
 
 [Tocacar](https://github.com/tocacar)
 
 -------
-
-##Books
 
 ###[Head First HTML with CSS & XHTML](http://www.headfirstlabs.com/books/hfhtml/)
 
@@ -19,18 +16,3 @@ Tocacar: Sharpen your skills with this great book. Full of great real world exam
 ###[HTML5 Up and Running](http://shop.oreilly.com/product/9780596806033.do)
 
 Tocacar: This book does what it says on the tin. It's a brisk, no nonsense look at HTML5.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

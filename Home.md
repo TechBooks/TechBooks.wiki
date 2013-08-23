@@ -10,13 +10,13 @@ You are encouraged to submit your own reading lists, along with a short comment 
 
 ##Structure
 
-I've created a few files for different programming languages to kick things off - feel free to add more.  
+I've created a separate pages for different programming languages/ topics to kick things off - feel free to add more.
 
-At the top of the page, under the 'Contributors' heading, add your details in this format:
+At the top of each page you contribute to, please add your details so people can associated you with your comments.  Please follow this format:
 
     [github-username](https://github.com/<github-username>)
 
-Please add your books to the list in alphabetical order (make sure it isn't already listed) then, underneath, add your name and what you thought of it, like this:
+Please add your books to the list in alphabetical order (make sure it isn't already listed) then, underneath, add your GitHub username and comment, like this:
 
     Tocacar: Great read, well written and packed full of good quality advice.  Would suit a intermediate-level developer. A must read.
 
@@ -24,7 +24,7 @@ When adding new books, please add them in alphabetical order by book title, so p
 
 ##Future
 
-If this idea takes off and people actually add books to the list, I will look at ways to make it more user friendly before things get out of hand.  If you have any ideas or suggestions, please open an issue and share them.
+If this idea takes off and people actually add books to the lists, I will look at ways to make it more user friendly before things get out of hand.  If you have any ideas or suggestions, please open an issue and share them.
 
 ##Sponsorship
 

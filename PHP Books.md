@@ -1,12 +1,9 @@
-##Contributors
 
 Please remember to add your GitHub username and link to your account here:
 
 [Tocacar](https://github.com/tocacar)
 
 -------
-
-##Books
 
 ### [Build Mobile](http://www.amazon.co.uk/Build-Mobile-Websites-Smart-Devices/dp/0987090844)
 
@@ -47,5 +44,3 @@ Tocacar:  Read my review [here](http://phpwomen.org/blog/2013/04/05/book-review-
 ### [The Grumpy Programmer's PHPUnit Cookbook](https://leanpub.com/grumpy-phpunit)
 
 Tocacar: Read my review [here](http://phpwomen.org/blog/2013/04/05/book-review-2-for-1-special-grumpy-programmer-guide-to-testable-applications-and-phpunit-cookbook/)
-
-

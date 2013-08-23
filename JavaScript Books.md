@@ -1,12 +1,9 @@
-##Contributors
 
 Please remember to add your GitHub username and link to your account here:
 
 [Tocacar](https://github.com/tocacar)
 
 -------
-
-##Books
 
 ###[Head First Javascript](http://www.headfirstlabs.com/books/hfjs/)
 
@@ -31,6 +28,3 @@ Tocacar: A beast of a book with >1,000 pages. Core, client- and server-side Java
 ###[YUI3 Cookbook](http://shop.oreilly.com/product/0636920013303.do)
 
 Tocacar: Excellent, excellent, excellent. Funny, well written and makes it look so easy.
-
-
-

@@ -1,12 +1,9 @@
-##Contributors
 
 Please remember to add your GitHub username and link to your account here:
 
 [Tocacar](https://github.com/tocacar)
 
 -------
-
-##Books
 
 ###[MySQL 5.0 Certification Study Guide](http://www.amazon.com/MySQL-5-0-Certification-Study-Guide/dp/0672328127)
 
