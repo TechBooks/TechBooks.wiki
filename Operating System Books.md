@@ -1,7 +1,6 @@
-
 Please remember to add your GitHub username and link to your account here:
 
-[Tocacar](https://github.com/tocacar)
+* [Tocacar](https://github.com/tocacar)
 
 -------
 
