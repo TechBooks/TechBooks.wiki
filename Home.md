@@ -6,7 +6,7 @@ What will you read next?
 
 ##The Goal
 
-You are encouraged to submit your own reading lists, along with a short comment on what you thought of the book (bit longer than a tweet, bit shorter than a few paragraphs).  Hopefully, in time, we'll build up comprehensive lists of the leading technical books in a range of programming languages or tools. 
+You are encouraged to add the books you've read, along with a short comment on what you thought of it (bit longer than a tweet, bit shorter than a few paragraphs).  Hopefully, in time, we'll build up comprehensive lists of the leading technical books in a range of programming languages or tools. 
 
 ##Structure
 
