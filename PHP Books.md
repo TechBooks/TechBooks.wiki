@@ -21,10 +21,6 @@ Tocacar: Read my review [here](http://phpwomen.org/blog/2013/03/28/book-review-m
 
 Tocacar: A brisk trot through the areas covered by the exam. Not suitable as a single resource for preparation, but to be fair it is just a guide.
 
-### [PHP 5 Objects, Patterns, and Practice](http://www.apress.com/9781590599099/)
-
-Flock3: A great guide and introduction to object orientated programming in PHP designed for those with an understanding of procedural programming, who are wishing to learn more about object orientated programming in the realm of PHP. Updated now to include information on OO concepts within PHP5.
-
 ### [PHP Master: Write Cutting Edge Code](http://www.amazon.com/PHP-Master-Write-Cutting-Edge/dp/0987090879)
 
 Tocacar: Read my review [here](http://phpwomen.org/blog/2012/01/10/book-review-php-master/)
@@ -32,6 +28,8 @@ Tocacar: Read my review [here](http://phpwomen.org/blog/2012/01/10/book-review-p
 ### [PHP Objects, Patterns and Practice](http://www.apress.com/9781430229254)
 
 Tocacar: Not suitable for a total beginner, I'd say,  but ok for a promising novice ready for the next level.  Not a particularly exciting read, but has good content nevertheless. Worth persevering with.
+
+Flock3: A great guide and introduction to object orientated programming in PHP designed for those with an understanding of procedural programming, who are wishing to learn more about object orientated programming in the realm of PHP. Updated now to include information on OO concepts within PHP5.
 
 ### [PHP Web Services](http://shop.oreilly.com/product/0636920028291.do)
 
